@@ -1,0 +1,23 @@
+{
+  "places": [
+    {
+      "position": 1,
+      "title": "Sample Cafe",
+      "address": "1 Example Road, Baguio",
+      "rating": 4.3,
+      "ratingCount": 12,
+      "category": "Coffee shop",
+      "website": "https://sample-cafe.example",
+      "cid": "example-1"
+    },
+    {
+      "position": 2,
+      "title": "Another Example Cafe",
+      "address": "2 Example Road, Baguio",
+      "rating": 4.6,
+      "ratingCount": 48,
+      "category": "Coffee shop",
+      "cid": "example-2"
+    }
+  ]
+}
